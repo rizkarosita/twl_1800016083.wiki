@@ -12,6 +12,8 @@ Jika belum menginstall CodeIgniter, adapun langkah-langkahnya:
 
    ![1](https://user-images.githubusercontent.com/62317649/86079994-093f9000-babc-11ea-8868-8a27f8217f97.PNG)
 
-    Dengan informasi tersebut berarti CodeIgniter versi 4.0.3 sudah terinstall.
+4. Dengan informasi tersebut berarti CodeIgniter versi 4.0.3 sudah terinstall, maka pada link localhost:8080 akan seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/86246200-cf15e180-bbd4-11ea-83a8-785bed6f0a03.png)
 
    
