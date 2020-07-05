@@ -1,5 +1,7 @@
 Langkah-langkah dalam membuat Sistem Login
 
+### Mendownload dan Pengecekan CodeIgniter 4. 
+
 1. Membuka alamat https://codeigniter.com/download, kemudian download file CodeIgniter 4
 
 2. Jika sudah kemudian kita cek terlebih dahulu versi php yang ada pada laptop kita masing-masing, karena CodeIgniter 4 ini membutuhkan php minimal 7.2. Maka dari itu dilakukan pengecekkan agar mengetahui php pada laptop kita versi berapa. Kemudian tuliskan perintah seperti di bawah ini
@@ -32,33 +34,148 @@ Langkah-langkah dalam membuat Sistem Login
 
    ![image](https://user-images.githubusercontent.com/62317649/86525038-e17d6d00-beab-11ea-831b-744faf6a0b74.png)
 
-7. Jika sudah, kita siapkan database. Beri nama database dengan **login_db** dengan isi variabel berupa email(PrimaryKey), password, firstname, lastname, date_created, dan date_update. Dengan isian seperti di bawah ini:
+### Menyiapkan file yang dibutuhkan dalam pembuatan Login Form
+
+1. Jika sudah, kita siapkan database. Beri nama database dengan **login_db** dengan isi variabel berupa email(PrimaryKey), password, firstname, lastname, date_created, dan date_update. Dengan isian seperti di bawah ini:
 
    ![image](https://user-images.githubusercontent.com/62317649/86525385-bd705a80-beb0-11ea-9aad-df232971f744.png)
 
-8. Kemudian kita buka text editor, buka folder **Login** pilih *app*, kemudian pilih *config* dan buka file App.php. Setelah dibuka kemudian isi pada public.$baseURL diubah seperti di bawah ini:
+2. Kemudian kita buka text editor, buka folder **Login** pilih *app*, kemudian pilih *config* dan buka file App.php. Setelah dibuka kemudian isi pada public.$baseURL diubah seperti di bawah ini:
 
-   ![image](https://user-images.githubusercontent.com/62317649/86525236-cceea400-beae-11ea-93f8-f6396b4a9314.png)
+   ![image](https://user-images.githubusercontent.com/62317649/86535445-98103a80-bf0a-11ea-99a9-06f2c30519b8.png)
 
-9. Jika sudah, kemudian ubah juga pada bagian public $indexPage yang diubah pada 'index.php' diubah menjadi seperti di bawah ini dan jangan lupa untuk save.
+3. Jika sudah, kemudian ubah juga pada bagian public $indexPage yang diubah pada 'index.php' diubah menjadi seperti di bawah ini dan jangan lupa untuk save.
 
-   ![image](https://user-images.githubusercontent.com/62317649/86525310-a8df9280-beaf-11ea-9e76-5d8c5b937c9d.png)
+   ![image](https://user-images.githubusercontent.com/62317649/86535691-449eec00-bf0c-11ea-935c-211cec217192.png)
 
-10. Lalu setelah mengatur di App.php, kita atur lagi pada file Database.php . Masih dalam file *Config*. Yang kita ubah pada bagian public $default yang akan menjadi seperti di bawah ini yang sudah diisikan sesuai dengan pengaturan.
+4. Lalu setelah mengatur di App.php, kita atur lagi pada file Database.php . Masih dalam file *Config*. Yang kita ubah pada bagian public $default yang akan menjadi seperti di bawah ini yang sudah diisikan sesuai dengan pengaturan.
 
     ![image](https://user-images.githubusercontent.com/62317649/86525361-636f9500-beb0-11ea-8509-6cdd93d758cc.png)
 
     Pada bagian username kita isikan 'root', dan bagian database kita isikan sesuai dengan nama database yang telah dibuat, kalau saya isikan dengan 'login_db'.
 
-11. Jika sudah, kita beralih pada file env. Pada file tersebut kita akan me-rename dengan menambahkan titik di depannya menjadi **.env**
+5. Jika sudah, kita beralih pada file env. Pada file tersebut kita akan me-rename dengan menambahkan titik di depannya menjadi **.env**
 
     ![image](https://user-images.githubusercontent.com/62317649/86525439-48e9eb80-beb1-11ea-8475-b9256fc49222.png)
 
-12. Lalu kita ubah # CI_ENVIRONMENT = production menjadi CI_ENVIRONMENT = production dengan kata lain menghapus #-nya. Maka akan menjadi seperti di bawah ini:
+6. Lalu kita ubah # CI_ENVIRONMENT = production menjadi CI_ENVIRONMENT = production dengan kata lain menghapus #-nya. Maka akan menjadi seperti di bawah ini:
 
     ![image](https://user-images.githubusercontent.com/62317649/86525469-ba299e80-beb1-11ea-9f2b-5df30dd1df6e.png)
 
-13. Kemudian kita mendownload templates terlebih dahulu pada link https://github.com/stisla/stisla. Jika sudah kita ekstrak file tersebut maka akan terdapat isi folder dari folder ekstrak-an tersebut.
+7. Kemudian kita mendownload templates terlebih dahulu pada link https://github.com/stisla/stisla. Jika sudah kita ekstrak file tersebut maka akan terdapat isi folder dari folder ekstrak-an tersebut.
 
-    
-   
+    ![4](https://user-images.githubusercontent.com/62317649/86530560-d8a88d80-bee3-11ea-90ac-47d269afd32e.PNG)
+
+8. Setelah sudah kita membuat folder tamplate pada folder *public*
+ 
+    ![5](https://user-images.githubusercontent.com/62317649/86530637-769c5800-bee4-11ea-8f86-245f61b2cf23.PNG)
+
+9. Berikut isi dari folder *tamplate*
+
+    ![image](https://user-images.githubusercontent.com/62317649/86530665-a6e3f680-bee4-11ea-8010-11a1bbfd23ab.png)
+
+10. Jika sudah kemudian pilih app/Views, lalu membuat folder baru di dalam folder View dengan nama **tamplates**
+
+    ![image](https://user-images.githubusercontent.com/62317649/86530748-a0a24a00-bee5-11ea-875a-c851d58b14bb.png)
+
+11. Kemudian di dalam folder *tamplates* membuat 4 buah file dengan nama *content.php*,*footer.php*,*header.php*, dan *wrapper.php*
+
+    ![6](https://user-images.githubusercontent.com/62317649/86530815-2e7e3500-bee6-11ea-83bb-7b2713efed4f.PNG)
+
+12. Lalu kita membuat 2 file baru di dalam folder *Views* yaitu login.php dan register.php
+
+    ![7](https://user-images.githubusercontent.com/62317649/86530920-2d99d300-bee7-11ea-95a3-aa2e4699f0ec.PNG)
+
+### Membuat tampilan Login Form
+
+1. Buka folder login/public/tamplate/pages dan pilih auth-login.html. Pada file ini berisikan code untuk tampilan login form.
+
+   ![image](https://user-images.githubusercontent.com/62317649/86531096-9b92ca00-bee8-11ea-9772-875c5fa314ca.png)
+
+2. Kemudian copy semua isi di dalam file tersebut di paste dalam file app/Views/login.php
+
+   ![image](https://user-images.githubusercontent.com/62317649/86531140-ead8fa80-bee8-11ea-8b5b-e19c63534095.png)
+
+3. Jika sudah kemudian copy dari line 1 - 18 paste di dalam file header.php yang berada dalam Views/tamplates/header.php
+
+   ![image](https://user-images.githubusercontent.com/62317649/86531176-46a38380-bee9-11ea-90e2-aa6f1dccbc04.png)
+
+4. Lalu copy dari line 101 - 117 paste di dalam file footer.php yang berada dalam Views/tamplates/footer.php
+
+   ![image](https://user-images.githubusercontent.com/62317649/86531250-ccbfca00-bee9-11ea-835d-a4a6223956bd.png)
+
+5. Jika semua sudah dicopy pada masing-masing file yang telah diisikan, maka pada file login.php bagian header dan footer dapat di hapus, maka isi code dari login.php hanya berupa body dan akan menjadi seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/86533726-55943100-befd-11ea-95d8-1c9692b05822.png)
+
+6. Setelah itu kita membuat file User.php pada folder *Controllers*
+
+   ![1](https://user-images.githubusercontent.com/62317649/86532569-52954280-bef5-11ea-946c-9a7e9b19f3ba.PNG)
+
+7. Kemudian buka file *content.php* pada Views/tamplates dan isikan code seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/86532605-a3a53680-bef5-11ea-9672-48bab47c415c.png)
+
+8. Jika sudah buka file *wrapper.php* dan isikan code seperti di bawah ini:
+
+   ![image](https://user-images.githubusercontent.com/62317649/86532642-d5b69880-bef5-11ea-910f-c2c018d85b77.png)
+
+9. Lalu buka Controllers/User.php dan isikan code seperti di bawah ini. Nantinya untuk mengatur data yang akan tampil.
+
+   ![image](https://user-images.githubusercontent.com/62317649/86532722-46f64b80-bef6-11ea-85be-ac74f8f89bc6.png)
+
+10. Kemudian buka file Routes.php di App/Config. Lalu ubah menjadi *User* pada line 19 dari $routes->setDefaultController('Home'); menjadi $routes->setDefaultController('User');. Hal ini juga dilakukan pada line 33. Sehingga menjadi seperti ini
+
+    ![image](https://user-images.githubusercontent.com/62317649/86532815-ec112400-bef6-11ea-964a-823f0b8a1b7a.png)
+
+11. Selanjutnya kita buka file header.php untuk membuat link_url agar sesuai dengan file yang berada di folder lain. Yang diberikan link_url di line 16 dan 17 seperti di bawah ini
+
+    ![image](https://user-images.githubusercontent.com/62317649/86532998-37780200-bef8-11ea-8609-821a40e052e6.png)
+
+12. Lalu kita buka file footer.php dan samakan dengan header.php tambahkan link_url yang ada di line 12 dan 13, maka akan menjadi seperti di bawah ini
+
+    ![image](https://user-images.githubusercontent.com/62317649/86533036-82921500-bef8-11ea-9ece-df34d0e5ef69.png)
+
+13. Jika sudah maka akan menjadi seperti di bawah ini. Yang merupakan tampilan Login-Form
+
+    ![image](https://user-images.githubusercontent.com/62317649/86536544-bbd77e80-bf12-11ea-8b2b-37d6a53a0773.png)
+
+### Membuat Tampilan Register
+
+1. Buka file auth-register.html di App/public/tamplate/pages dan copy code yang ada di auth-register.html. 
+
+   ![image](https://user-images.githubusercontent.com/62317649/86534614-c50d1f00-bf03-11ea-9305-326276b6f554.png)
+
+2. Lalu paste di file *register.php* pada App/Views dengan sedikit diubah sesuai dengan pilihan kita masing-masing. Lalu, dihapus bagian header dan footer karena sudah ada pada filenya sendiri.
+
+   ![image](https://user-images.githubusercontent.com/62317649/86534719-c68b1700-bf04-11ea-9e0d-536fb5968251.png)
+
+3. Jika sudah kemudian buka kembali file *User.php* dan tambahkan method di bawah ini untuk menampilkan halaman register.
+
+   ![image](https://user-images.githubusercontent.com/62317649/86534732-f0443e00-bf04-11ea-8d76-44b366c5ccfd.png)
+
+4. Kemudian run alamat localhost:8080/User/register, maka tampilan register akan menjadi seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/86535471-c4c45200-bf0a-11ea-9e70-c2fe3c8980aa.png)
+
+5. Selanjutnya, kita akan mengoperasikan fungsi dari *create account* agar terhubung dengan register ketika diklik. Buka file login.php dan tambahkan code seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/86535629-deb26480-bf0b-11ea-93c0-627282b80faf.png)
+
+6. Maka ketika kita membuka halaman login:
+
+   ![image](https://user-images.githubusercontent.com/62317649/86536544-bbd77e80-bf12-11ea-8b2b-37d6a53a0773.png)
+
+   Setelah di klik *create account*, secara otomatis akan berpindah ke halaman register
+
+   ![image](https://user-images.githubusercontent.com/62317649/86535814-31d8e700-bf0d-11ea-9294-91b341f52f84.png)
+
+### Membuat Login - Form terhubung dengan Database
+
+1. Buka file login.php dan ubah coding pada line 48 dengan menambahkan code {name="login"}
+
+   ![image](https://user-images.githubusercontent.com/62317649/86536051-d871b780-bf0e-11ea-8c75-e3c443bd1283.png)
+
+2. Kemudian kita tambahkan code di file login.php seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/86536524-8763c280-bf12-11ea-804f-0a2b44d35c46.png)
