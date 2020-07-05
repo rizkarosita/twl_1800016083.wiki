@@ -54,5 +54,11 @@ Langkah-langkah dalam membuat Sistem Login
 
     ![image](https://user-images.githubusercontent.com/62317649/86525439-48e9eb80-beb1-11ea-8475-b9256fc49222.png)
 
-12.
+12. Lalu kita ubah # CI_ENVIRONMENT = production menjadi CI_ENVIRONMENT = production dengan kata lain menghapus #-nya. Maka akan menjadi seperti di bawah ini:
+
+    ![image](https://user-images.githubusercontent.com/62317649/86525469-ba299e80-beb1-11ea-9f2b-5df30dd1df6e.png)
+
+13. Kemudian kita mendownload templates terlebih dahulu pada link https://github.com/stisla/stisla. Jika sudah kita ekstrak file tersebut maka akan terdapat isi folder dari folder ekstrak-an tersebut.
+
+    
    
