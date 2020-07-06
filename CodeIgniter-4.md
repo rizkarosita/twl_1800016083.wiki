@@ -176,6 +176,42 @@ Langkah-langkah dalam membuat Sistem Login
 
    ![image](https://user-images.githubusercontent.com/62317649/86536051-d871b780-bf0e-11ea-8c75-e3c443bd1283.png)
 
-2. Kemudian kita tambahkan code di file login.php seperti di bawah ini
+2. Kemudian kita tambahkan code di file login.php seperti di bawah ini yang memiliki fungsi nantinya sebagai code dasar untuk menyambungkan ke database.
 
    ![image](https://user-images.githubusercontent.com/62317649/86536524-8763c280-bf12-11ea-804f-0a2b44d35c46.png)
+
+3. Jika sudah kemudian kita membuat file *koneksi.php* di dalam folder Login. Jadi tidak di dalam folder manapun. Kemudian isikan code seperti di bawah ini dengan menggunakan perintah **mysqli_connect** dengan fungsi untuk menghubungkan ke sql/database.
+
+   ![image](https://user-images.githubusercontent.com/62317649/86592381-8c318080-bfbd-11ea-9af6-1f33918c7ef8.png)
+
+   Dengan keterangan *"localhost"* karena kita berada di folder xampp/htdocs, *"root"* sebagai user dari database, *""* sebagai kata sandi database, dan *"login_db"* sebagai nama database yang telah dibuat.
+
+4. Kemudian kita buka file login.php ubah code *echo "Ok";* menjadi **include"../koneksi.php";** dengan tujuan agar dapat terhubung dengan fole koneksi.php yang sudah dibuat
+
+   ![image](https://user-images.githubusercontent.com/62317649/86593525-994f6f00-bfbf-11ea-8205-824954d93a3e.png)
+
+5. Selanjutnya kita membuat variabel inputan data dengan code seperti di bawah ini. Code di bawah ini nantinya akan ada proses penyimpanan data maka dari itu menggunakan method $_POST yang melalui kolom email dan password.
+
+   ![image](https://user-images.githubusercontent.com/62317649/86593880-3d391a80-bfc0-11ea-90be-d9a6b32afdb2.png)
+
+6. Jika sudah kita lanjut menambahkan code untuk pengecekan data yang diinput dengan data yang ada di database dengan menggunakan code **$cek_email = mysqli_query($conn, "SELECT * FROM User WHERE email = '$email'");**
+
+   ![image](https://user-images.githubusercontent.com/62317649/86594567-745bfb80-bfc1-11ea-9623-7e282d4033a9.png)
+
+7. Lalu dilanjutkan dengan proses menghitung row, dimana jika email yang diinputkan sama dengan yang ada di database akan diberi nilai = 1, sedangkan email yang diinputkan tidak sesuai maka akan diberi nilai = 0.
+
+   ![image](https://user-images.githubusercontent.com/62317649/86596020-c9007600-bfc3-11ea-8824-4f9ebe9ea696.png)
+
+8. Jika sudah lanjut dalam proses logika pengecekan data di dalam row. Jika data di dalam row == 1 atau ditemukan maka akan lanjut ke dalam proses seleksi password, jika data dalam row != 1 maka akan ada pemberitahuan bahwa email yang diinputkan salah atau tidak terdaftar.
+
+   ![image](https://user-images.githubusercontent.com/62317649/86598050-c2273280-bfc6-11ea-95d6-949ca65b6e61.png)
+
+9. Kemudian isi code yang berada di dalam if($row === 1), sehingga menjadi seperti di bawah ini. Code ini digunakan untuk mengambil password dari database. Lalu juga terdapat code untuk pengecekkan password.
+
+   ![image](https://user-images.githubusercontent.com/62317649/86598623-922c5f00-bfc7-11ea-9570-9b4de01fd040.png)
+
+   
+
+    
+
+   
