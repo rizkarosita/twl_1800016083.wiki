@@ -210,8 +210,35 @@ Langkah-langkah dalam membuat Sistem Login
 
    ![image](https://user-images.githubusercontent.com/62317649/86598623-922c5f00-bfc7-11ea-9570-9b4de01fd040.png)
 
-   
+10. Lalu kita menambahkan code yang akan menunjukkan pemberitahuan bahwa kata sandi salah, jika kata sandi benar maka akan berpindah laman.
 
+     ![image](https://user-images.githubusercontent.com/62317649/86786238-f9144b80-c08d-11ea-8c90-3a38f543a6ab.png)
+
+11. Jika sudah dilanjutkan dengan pengisian database secara komplit, seperti di bawah ini:
+
+    ![image](https://user-images.githubusercontent.com/62317649/86790291-780b8300-c092-11ea-818d-3141118f1ce0.png)
+
+12. Lalu kita masuk ke alamat localhost:8080 untuk mencoba apakah code sudah bisa digunakan
+
+    ![image](https://user-images.githubusercontent.com/62317649/86790460-ab4e1200-c092-11ea-867f-a7af6bfaa74c.png)
+
+    Kemudian jika kita langsung meng-klik tombol login maka akan muncul seperti di bawah ini:
+
+    ![image](https://user-images.githubusercontent.com/62317649/86790614-d2a4df00-c092-11ea-8615-87bdcd5fc475.png)
+
+    Kita cobakan untuk masukkan email yang tidak sesuai tetapi sandi yang benar, kita akan gunakan akun Rosita
+    Email : rosita@gmail.com Password : 123456789
+
+    ![image](https://user-images.githubusercontent.com/62317649/86791102-637bba80-c093-11ea-9930-f20998d68ed4.png)
+
+    Kita cobakan untuk masukkan email yang sesuai tetapi sandi yang salah, kita akan gunakan akun Rosita
+    Email : rosita@gmail.com Password : 123456789
     
+    ![image](https://user-images.githubusercontent.com/62317649/86791260-8ad28780-c093-11ea-8c13-0b548a61ac1c.png)
+
+    Jika kita masukkan email beserta sandi yang benar maka akan menampilkan seperti di bawah ini, dengan menggunakan akun tekweb
+    Email : tekweblanjut@gmail.com Password : tekwebci4. Secara otomatis akan terhubung dengan web yang sudah di-link
+
+    ![image](https://user-images.githubusercontent.com/62317649/86794662-f702ba80-c096-11ea-9735-1e1eb36c9822.png)
 
    
