@@ -241,4 +241,32 @@ Langkah-langkah dalam membuat Sistem Login
 
     ![image](https://user-images.githubusercontent.com/62317649/86794662-f702ba80-c096-11ea-9735-1e1eb36c9822.png)
 
-   
+### Membuat Data Registrasi Tersimpan di Database
+
+1. Buat new file dengan nama my_user.php pada folder *Models* di App/Models dengan mengisikan code seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/86797701-3088f500-c09a-11ea-8774-1aa0bfb680eb.png)
+
+2. Lalu tambahkan sedikit code pada file *User.php* seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/86798249-c6248480-c09a-11ea-8b8a-a7db27c9d903.png)
+
+3. Kemudian tambahkan method regis untuk menyimpan data inputan yang baru ke dalam database.
+
+  ![image](https://user-images.githubusercontent.com/62317649/86804912-8e6d0b00-c0a1-11ea-8ad9-a0b1adf1a3dc.png)
+
+4. Lalu tambahkan code yang bertujuan method regis di Controllers berfungsi pada menu register dengan membuka file *register.php*
+
+   ![image](https://user-images.githubusercontent.com/62317649/86804670-4e0d8d00-c0a1-11ea-8dab-1de2ffb5ee23.png)
+
+### Membuat Flash Data
+
+1. Buka file User.php dan tambahkan beberapa code seperti di bawah ini:
+
+   ![image](https://user-images.githubusercontent.com/62317649/86805155-d2f8a680-c0a1-11ea-9130-67f88b2fd273.png)
+
+2. Kemudian panggil bagian message di file User.ph tadi di file *login.php* seperti di bawah ini. Code ini akan menampilkan pemberitahuan bahwa registrasi/pendaftaran telah berhasil.
+
+   ![image](https://user-images.githubusercontent.com/62317649/86809089-ad6d9c00-c0a5-11ea-9649-2e5bb5bfcf85.png)
+
+3. Jika sudah kita langsung masuk url localhost:8080/public/user
