@@ -245,15 +245,15 @@ Langkah-langkah dalam membuat Sistem Login
 
 1. Buat new file dengan nama my_user.php pada folder *Models* di App/Models dengan mengisikan code seperti di bawah ini
 
-   ![image](https://user-images.githubusercontent.com/62317649/86797701-3088f500-c09a-11ea-8774-1aa0bfb680eb.png)
+   ![image](https://user-images.githubusercontent.com/62317649/86926810-b8373800-c15c-11ea-9711-65a08cbd2110.png)
 
 2. Lalu tambahkan sedikit code pada file *User.php* seperti di bawah ini
 
    ![image](https://user-images.githubusercontent.com/62317649/86798249-c6248480-c09a-11ea-8b8a-a7db27c9d903.png)
 
-3. Kemudian tambahkan method regis untuk menyimpan data inputan yang baru ke dalam database.
+3. Kemudian tambahkan method regis di User.php untuk menyimpan data inputan yang baru ke dalam database.
 
-  ![image](https://user-images.githubusercontent.com/62317649/86804912-8e6d0b00-c0a1-11ea-8ad9-a0b1adf1a3dc.png)
+   ![image](https://user-images.githubusercontent.com/62317649/86921831-f715bf80-c155-11ea-8c3a-e3bc9a98ee44.png)
 
 4. Lalu tambahkan code yang bertujuan method regis di Controllers berfungsi pada menu register dengan membuka file *register.php*
 
@@ -263,10 +263,38 @@ Langkah-langkah dalam membuat Sistem Login
 
 1. Buka file User.php dan tambahkan beberapa code seperti di bawah ini:
 
-   ![image](https://user-images.githubusercontent.com/62317649/86805155-d2f8a680-c0a1-11ea-9130-67f88b2fd273.png)
+   ![image](https://user-images.githubusercontent.com/62317649/86921873-085ecc00-c156-11ea-902f-bc214ce5e9af.png)
 
-2. Kemudian panggil bagian message di file User.ph tadi di file *login.php* seperti di bawah ini. Code ini akan menampilkan pemberitahuan bahwa registrasi/pendaftaran telah berhasil.
+2. Kemudian panggil bagian message di file User.php tadi di file *login.php* seperti di bawah ini. Code ini akan menampilkan pemberitahuan bahwa registrasi/pendaftaran telah berhasil.
 
-   ![image](https://user-images.githubusercontent.com/62317649/86809089-ad6d9c00-c0a5-11ea-9649-2e5bb5bfcf85.png)
+   ![image](https://user-images.githubusercontent.com/62317649/86920973-a81b5a80-c154-11ea-958d-6ede0567a12b.png)
 
-3. Jika sudah kita langsung masuk url localhost:8080/public/user
+3. Jika sudah kita langsung masuk url localhost:8080/public/User untuk mencoba melakukan registrasi
+
+   ![image](https://user-images.githubusercontent.com/62317649/86919793-f92a4f00-c152-11ea-9a1b-737017ee8885.png)
+
+   Lalu kita isikan data sesuai dengan yang ada di dalam form registrasi:
+   First Name : Salsabila
+   Last Name : Aulia
+   Email : salsabila123@gmail.com
+   Password : salsabila
+   
+   ![image](https://user-images.githubusercontent.com/62317649/86920230-aac98000-c153-11ea-9253-91158d7c1fc6.png)
+
+4. Jika berhasil akan mendapatkan pemberitahuan dan masuk ke login seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/86925415-0fd4a400-c15b-11ea-947a-927c9a2e6bdf.png)
+
+5. Kemudian cek di sql, data yang kita register tadi sudah masuk database *login_db* atau belum dengan melakukan refresh. Jika berhasil maka akan terdapat tambahan data seperti di bawah ini:
+
+   ![image](https://user-images.githubusercontent.com/62317649/86926245-0861ca80-c15c-11ea-881e-81db262f6a91.png)
+
+6. Jika sudah dicek, kemudian mencoba login dengan email dan password yang baru saja register..
+   
+   ![image](https://user-images.githubusercontent.com/62317649/86926489-537bdd80-c15c-11ea-9578-4fdb089fa9b3.png)
+
+7. Apabila benar maka otomatis akan masuk ke dalam laman creative.php seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/86926574-71494280-c15c-11ea-9d0d-973d7f5289ae.png)
+
+   
