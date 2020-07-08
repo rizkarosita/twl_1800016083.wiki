@@ -251,19 +251,19 @@ Langkah-langkah dalam membuat Sistem Login
 
    ![image](https://user-images.githubusercontent.com/62317649/86798249-c6248480-c09a-11ea-8b8a-a7db27c9d903.png)
 
-3. Kemudian tambahkan method regis di User.php untuk menyimpan data inputan yang baru ke dalam database.
+3. Kemudian tambahkan method regis di *User.php* untuk menyimpan data inputan yang baru ke dalam database.
 
-   ![image](https://user-images.githubusercontent.com/62317649/86921831-f715bf80-c155-11ea-8c3a-e3bc9a98ee44.png)
+   ![image](https://user-images.githubusercontent.com/62317649/86927074-0e0be000-c15d-11ea-8c83-d21133887aa0.png)
 
 4. Lalu tambahkan code yang bertujuan method regis di Controllers berfungsi pada menu register dengan membuka file *register.php*
 
-   ![image](https://user-images.githubusercontent.com/62317649/86804670-4e0d8d00-c0a1-11ea-8dab-1de2ffb5ee23.png)
+  ![image](https://user-images.githubusercontent.com/62317649/86927197-3abff780-c15d-11ea-9fc5-0c1e2f86e60f.png)
 
 ### Membuat Flash Data
 
-1. Buka file User.php dan tambahkan beberapa code seperti di bawah ini:
+1. Buka file *User.php* dan tambahkan beberapa code seperti di bawah ini:
 
-   ![image](https://user-images.githubusercontent.com/62317649/86921873-085ecc00-c156-11ea-902f-bc214ce5e9af.png)
+   ![image](https://user-images.githubusercontent.com/62317649/86927273-54f9d580-c15d-11ea-8436-6574d5dd6679.png)
 
 2. Kemudian panggil bagian message di file User.php tadi di file *login.php* seperti di bawah ini. Code ini akan menampilkan pemberitahuan bahwa registrasi/pendaftaran telah berhasil.
 
@@ -273,10 +273,14 @@ Langkah-langkah dalam membuat Sistem Login
 
    ![image](https://user-images.githubusercontent.com/62317649/86919793-f92a4f00-c152-11ea-9a1b-737017ee8885.png)
 
-   Lalu kita isikan data sesuai dengan yang ada di dalam form registrasi:
+   Lalu kita isikan data sesuai dengan yang ada di dalam form registrasi :
+
    First Name : Salsabila
+
    Last Name : Aulia
+
    Email : salsabila123@gmail.com
+
    Password : salsabila
    
    ![image](https://user-images.githubusercontent.com/62317649/86920230-aac98000-c153-11ea-9253-91158d7c1fc6.png)
